@@ -1,1 +1,1 @@
-Welcome to the elteikthesis wiki!
+[[Quick start guide for Linux|Quick-start-guide-for-Linux]]
