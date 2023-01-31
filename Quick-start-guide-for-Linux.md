@@ -65,3 +65,6 @@ Install
 ```
 sudo apt install texlive-font-utils
 ```
+
+## Credits
+Guide based on description in [#12](https://github.com/mcserep/elteikthesis/issues/12) by [@schaumb](https://github.com/schaumb).
